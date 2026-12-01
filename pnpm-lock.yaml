@@ -308,8 +308,8 @@ importers:
         specifier: 9.15.1
         version: 9.15.1(supports-color@8.1.1)
       openapi-backend:
-        specifier: ^5.25.0
-        version: 5.25.0(@types/json-schema@7.0.15)
+        specifier: ^5.26.0
+        version: 5.26.0(@types/json-schema@7.0.15)
       pdfkit:
         specifier: ^0.21.0
         version: 0.21.0
@@ -514,8 +514,8 @@ packages:
     resolution: {integrity: sha512-rEoeK/qBZCLzqt9a3Q3Dnb5TUyXnZlxVaWr9ZXBV65Ppzcz59dx3Ik5YUxtni+36CtZgJdhQaYkLgHBdqjxjoA==}
     engines: {node: '>=7.0.0'}
 
-  '@apidevtools/json-schema-ref-parser@16.0.8':
-    resolution: {integrity: sha512-I/VwYjPV/OTQegEhO+ITP2cFUChohqMJ6pNSXx2Q2dLCbGGa5WWT1ATCFhjseapSCcfcFxk04Bg07dgwSs+Pxw==}
+  '@apidevtools/json-schema-ref-parser@16.1.1':
+    resolution: {integrity: sha512-RY1qaEozeVToivXj1lBq6X5pdmPz7sRxxXL7QloUPeOUYALWSM18hf/sI6JqzVXGsCLrZPkGGK19oHKP6UPQJw==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
       '@types/json-schema': ^7.0.15
@@ -4457,8 +4457,8 @@ packages:
     resolution: {integrity: sha512-YgBpdJHPyQ2UE5x+hlSXcnejzAvD0b22U2OuAP+8OnlJT+PjWPxtgmGqKKc+RgTM63U9gN0YzrYc71R2WT/hTA==}
     engines: {node: '>=18'}
 
-  openapi-backend@5.25.0:
-    resolution: {integrity: sha512-j5pAZFRqPFXKVmdzP4c6SEzmQadEap4xaYc+GtmhGGxI0zBrdjTT2lxKNiGtde9tuG/H2D5bSCEtJwIlqLm3hA==}
+  openapi-backend@5.26.0:
+    resolution: {integrity: sha512-kO5XU6PGzwcqyu/8wqecqrA1Fax5aClD/5lrYsueQ2eZEr6HqLXzIHFfyVk18jj4kHCUKElBI1PMp5pcufEf0Q==}
     engines: {node: '>=20.0.0'}
 
   openapi-fetch@0.17.0:
@@ -5883,7 +5883,7 @@ snapshots:
       chunk-array: 1.0.2
       enforce-range: 1.0.0
 
-  '@apidevtools/json-schema-ref-parser@16.0.8(@types/json-schema@7.0.15)':
+  '@apidevtools/json-schema-ref-parser@16.1.1(@types/json-schema@7.0.15)':
     dependencies:
       '@types/json-schema': 7.0.15
       js-yaml: 5.5.0
@@ -10024,9 +10024,9 @@ snapshots:
       is-inside-container: 1.0.0
       wsl-utils: 0.1.0
 
-  openapi-backend@5.25.0(@types/json-schema@7.0.15):
+  openapi-backend@5.26.0(@types/json-schema@7.0.15):
     dependencies:
-      '@apidevtools/json-schema-ref-parser': 16.0.8(@types/json-schema@7.0.15)
+      '@apidevtools/json-schema-ref-parser': 16.1.1(@types/json-schema@7.0.15)
       ajv: 8.20.0
       bath-es5: 3.0.3
       cookie: 1.1.1
