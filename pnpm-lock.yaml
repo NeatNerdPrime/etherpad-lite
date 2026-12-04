@@ -248,8 +248,8 @@ importers:
         specifier: ^2.0.1
         version: 2.0.1
       jose:
-        specifier: ^6.2.18
-        version: 6.2.18
+        specifier: ^6.2.19
+        version: 6.2.19
       js-cookie:
         specifier: ^3.0.8
         version: 3.0.8
@@ -306,7 +306,7 @@ importers:
         version: 10.6.3
       oidc-provider:
         specifier: 9.16.0
-        version: 9.16.0
+        version: 9.16.0(supports-color@8.1.1)
       openapi-backend:
         specifier: ^5.26.1
         version: 5.26.1(@types/json-schema@7.0.15)
@@ -3848,9 +3848,6 @@ packages:
 
   isexe@2.0.0:
     resolution: {integrity: sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw==}
-
-  jose@6.2.18:
-    resolution: {integrity: sha512-doV4thUwgkrycJH4yLeqwTGIIZphHl+pk7CPReuMIhYhncmgzdko85MaCG4YQFTxqMFr1/oEH32tZuKKovcDEg==}
 
   jose@6.2.19:
     resolution: {integrity: sha512-NnThKzdK4dJTUQOBoMB0bF3Xmw4EtbFTo4xzeLaoBwcuOdBVDQcKB3/86DUTWjVMXkZOdaqZVo2OU6DllhS+9Q==}
@@ -9394,8 +9391,6 @@ snapshots:
 
   isexe@2.0.0: {}
 
-  jose@6.2.18: {}
-
   jose@6.2.19: {}
 
   js-cookie@3.0.8: {}
@@ -9968,7 +9963,7 @@ snapshots:
 
   obug@3.0.0: {}
 
-  oidc-provider@9.16.0:
+  oidc-provider@9.16.0(supports-color@8.1.1):
     dependencies:
       debug: 4.4.3(supports-color@8.1.1)
       jose: 6.2.19
